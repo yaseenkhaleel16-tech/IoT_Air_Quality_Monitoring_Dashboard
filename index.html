@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Quality Monitoring Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><p class="eyebrow">INTERNET OF THINGS · ENVIRONMENT</p><h1>Air Quality Monitor</h1><p class="sub">Live pollution readings and environmental conditions</p></div><div class="status"><span class="dot"></span><span id="connection">SIMULATION ONLINE</span></div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">CURRENT AIR QUALITY</p><h2 id="quality">Moderate</h2><p id="qualityText">Air quality is acceptable. Sensitive people should take care.</p></div><div class="aqi"><strong id="aqi">78</strong><span>DEMO AQI</span></div></section>
+<section class="cards">
+<article class="metric"><span class="symbol">◉</span><p>PM2.5</p><strong id="pm25">24</strong><small>µg/m³</small></article>
+<article class="metric"><span class="symbol">◌</span><p>PM10</p><strong id="pm10">42</strong><small>µg/m³</small></article>
+<article class="metric"><span class="symbol">⌁</span><p>Gas sensor index</p><strong id="gas">165</strong><small>relative reading</small></article>
+<article class="metric"><span class="symbol">♨</span><p>Temperature</p><strong id="temp">28.4</strong><small>°C</small></article>
+<article class="metric"><span class="symbol">≈</span><p>Humidity</p><strong id="humidity">56</strong><small>%</small></article>
+</section>
+<section class="panel"><div class="panelhead"><div><h3>Pollution trend</h3><p>Recent PM2.5 sample readings · demo data</p></div><span class="tag">LIVE DEMO</span></div><canvas id="chart" width="900" height="240"></canvas></section>
+<section class="bottom">
+<div class="panel"><h3>Pollution status</h3><div class="barrow"><span>PM2.5</span><div class="track"><div id="pmbar" class="fill"></div></div><b id="pmstatus">Moderate</b></div><div class="barrow"><span>PM10</span><div class="track"><div id="pm10bar" class="fill blue"></div></div><b id="pm10status">Moderate</b></div><div class="barrow"><span>Gas index</span><div class="track"><div id="gasbar" class="fill gold"></div></div><b id="gasstatus">Normal</b></div></div>
+<div class="panel alertpanel"><h3>Alert centre</h3><div id="alert" class="alert">✓ No high-pollution alert. Readings are within demo limits.</div><p class="note">Alerts are generated from simulated values. This is an educational prototype, not a certified air-quality instrument.</p><button id="toggle">Pause simulation</button></div>
+</section>
+<footer>IoT-Based Air Quality & Pollution Monitoring Dashboard · Student prototype</footer>
+</main><script src="script.js"></script>
+</body></html>
